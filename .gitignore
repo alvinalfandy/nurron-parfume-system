@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+backend/**/bin/
+backend/**/obj/
+.vs/
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*
+appsettings.Development.json
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded Files (Local Storage)
+backend/**/wwwroot/uploads/
+public/uploads/
+
+# User Request: Ignore all Markdown files except the main README.md
+*.md
+!README.md
+*.pdf
+*.zip

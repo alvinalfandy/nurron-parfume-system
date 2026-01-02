@@ -1,0 +1,31 @@
+using BCrypt.Net;
+
+var password = "alvin123";
+var hash = BCrypt.Net.BCrypt.HashPassword(password);
+
+Console.WriteLine("========================================");
+Console.WriteLine("PASSWORD HASH GENERATED!");
+Console.WriteLine("========================================");
+Console.WriteLine($"Password: {password}");
+Console.WriteLine($"Hash: {hash}");
+Console.WriteLine("========================================");
+Console.WriteLine("\nCOPY COMMAND DI BAWAH KE MONGOSH:\n");
+Console.WriteLine("use nurron_parfume\n");
+Console.WriteLine("db.users.insertOne({");
+Console.WriteLine("  name: \"Alvin Alfandy\",");
+Console.WriteLine("  email: \"alvinalfandy0601@gmail.com\",");
+Console.WriteLine($"  passwordHash: \"{hash}\",");
+Console.WriteLine("  role: \"Admin\",");
+Console.WriteLine("  phone: \"081234567890\",");
+Console.WriteLine("  createdAt: new Date()");
+Console.WriteLine("})\n");
+Console.WriteLine("db.users.insertOne({");
+Console.WriteLine("  name: \"Alvin Customer\",");
+Console.WriteLine("  email: \"alvinalfandy150@gmail.com\",");
+Console.WriteLine($"  passwordHash: \"{hash}\",");
+Console.WriteLine("  role: \"Customer\",");
+Console.WriteLine("  phone: \"081234567890\",");
+Console.WriteLine("  createdAt: new Date()");
+Console.WriteLine("})\n");
+Console.WriteLine("db.users.find()");
+Console.WriteLine("\n========================================");
